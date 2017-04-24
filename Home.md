@@ -1,4 +1,4 @@
-# In this wiki I record some concepts I believe is worth memorizing
+# Notes about this project
 
 ## JSON.parse()
 Help you convert JSON string to JSON object or value
