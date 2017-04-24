@@ -10,11 +10,12 @@ Used to send HTTP request, often be used to do ajax effect.
 If we want to do AJAX effect by pure js, we can 
 1. Create a new XMLHttpRequest
 2. Use open() and send() method to specify the request and send to the server
+  - When send POST request, you can send data as argument pass through by [send()](https://developer.mozilla.org/zh-TW/docs/Web/API/XMLHttpRequest/send)
 ```javascript
 var weatherConditions = new XMLHttpRequest();
 
 weatherConditions.open('GET', conditionsPath, true);
-weatherConditions.send();
+weatherConditions.send('string');
 ```
 ![Check this image from w3cschool for more detail about open() and send() method](http://www.createyourownlives.com/wp-content/uploads/屏幕截图-2017-04-24-16.04.58.png)
 
